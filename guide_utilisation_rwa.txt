@@ -1,0 +1,54 @@
+# Guide pédagogique : Les 4 étapes principales de l’application ECL
+
+Ce guide explique le rôle et le fonctionnement de chaque étape du pipeline ECL, de la génération des données à l’affichage des résultats dans l’application web.
+
+---
+
+## 1. Simulation ETL
+Cette étape génère des données bancaires synthétiques réalistes : contreparties, expositions,
+ garanties, notations, etc. Elle permet de simuler un portefeuille de
+  crédits et de préparer les fichiers d’entrée pour la suite du pipeline.
+
+**Comment générer ?**
+- Lancer l’application et cliquer sur “Simulation ETL”
+- Les fichiers sont créés dans le dossier `data/`
+- Visualisation possible dans l’onglet ETL
+
+---
+
+## 2. Staging IFRS 9
+Le moteur de staging applique les règles IFRS 9 pour 
+classer chaque exposition dans un “stage” de risque : 
+Stage 1 (faible risque), Stage 2 (risque accru), Stage 3 
+(défaut). Les migrations et les critères sont automatisés.
+
+**Comment exécuter ?**
+- Cliquer sur “Staging IFRS 9” dans l’application
+- Les résultats sont sauvegardés dans `data/EXPOSITIONS_ST_AGED_*.csv`
+- Visualisation des migrations et des statistiques dans l’onglet Staging
+
+---
+
+## 3. Calcul ECL
+Cette étape calcule les pertes de crédit
+ attendues (ECL) pour chaque exposition,
+  selon plusieurs scénarios (central, optimiste, pessimiste).
+  Les paramètres de risque (PD, LGD, EAD) sont appliqués automatiquement.
+
+**Comment exécuter ?**
+- Cliquer sur “Calcul ECL” dans l’application
+- Les résultats sont exportés dans le dossier `results/`
+- Visualisation des KPIs, graphiques et exports dans l’onglet ECL
+
+---
+
+## 4. Reporting (inclut RWA)
+L’étape finale regroupe tous les résultats : synthèse, visualisations, contrôles qualité, export final. L’onglet “Reporting” affiche aussi le calcul RWA (Risk Weighted Assets) avec les indicateurs et graphiques dédiés.
+
+**Comment afficher ?**
+- Cliquer sur “Reporting” dans l’application
+- L’onglet “Synthèse RWA” présente le résultat du calcul RWA
+- Tous les exports sont disponibles dans le dossier `results/`
+
+L’utilisateur suit ces étapes pour générer, exécuter et visualiser 
+le résultat RWA dans l’interface web.

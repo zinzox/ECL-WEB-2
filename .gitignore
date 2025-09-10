@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.log
+
+# Environnement virtuel
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# Dossiers de données et résultats générés
+results/*.csv
+data/*.csv
+!data/README.md
+
+# Fichiers système
+.DS_Store
+Thumbs.db

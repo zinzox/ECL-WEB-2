@@ -1,0 +1,77 @@
+# Définition du RWA
+
+Le RWA (Risk Weighted Assets, ou actifs pondérés par les risques)
+ est un indicateur réglementaire utilisé par les banques pour mesurer 
+ le niveau de risque de leurs actifs. Il sert à déterminer le capital minimum que la banque
+  doit détenir pour couvrir ses risques de crédit, selon les exigences des régulateurs 
+  (CRR3, Bâle III).
+
+# Comment calculer le risk weight
+
+Le risk weight (pondération de risque) est attribué à chaque 
+exposition selon le type de contrepartie ou d’actif. Il est défini par
+ la réglementation et dépend du profil de risque :
+- Souverain AAA : 0%
+- Banque AAA : 20%
+- Immobilier résidentiel : 50%
+- Particulier (retail) : 75%
+- Entreprise (corporate) : 100%
+- Immobilier commercial, non noté, autres : 100%
+
+Pour chaque ligne d’exposition, on applique la formule :
+RWA = EAD × risk_weight
+où EAD est le montant exposé au risque (Exposure At Default).
+# Origine des pourcentages de pondération
+
+Les pourcentages utilisés pour le calcul du RWA (ex : 100%, 75%, 35%, 0%, etc.) sont définis par la réglementation bancaire internationale (CRR3, Bâle III).
+
+Ils reflètent le niveau de risque associé à chaque type de contrepartie ou d’actif :
+- **100%** pour les entreprises (corporate) : risque élevé, la banque doit couvrir tout le montant.
+- **75%** pour les particuliers (retail) : risque modéré, la banque couvre une partie.
+- **35%** pour le retail qualifié : risque faible (ex : prêts immobiliers résidentiels bien garantis).
+- **0%** pour les souverains AAA : risque quasi nul (États très bien notés).
+- **20%** pour les banques AAA : risque faible.
+- **50%** pour l’immobilier résidentiel : risque intermédiaire.
+- **100%** pour l’immobilier commercial ou non noté : risque élevé.
+
+Ces pourcentages sont fixés par les régulateurs pour standardiser le calcul du capital requis et garantir la stabilité du système bancaire. Ils tiennent compte de la probabilité de défaut et de la qualité de la garantie ou de la contrepartie.
+# Explication du calcul du RWA (Risk Weighted Assets)
+
+Le RWA (Risk Weighted Assets) est un indicateur réglementaire utilisé par les banques pour mesurer le niveau de risque de leurs actifs et déterminer le capital minimum à détenir.
+
+## Principe
+Chaque exposition (prêt, obligation, etc.) est multipliée par un coefficient de risque (risk weight) 
+défini par la réglementation
+ (CRR3, Bâle III, etc.). Ce coefficient dépend du type de contrepartie ou d'actif :
+- Entreprise (Corporate) : 100%
+- Particulier (Retail) : 75%
+- Retail qualifié : 35%
+- Souverain AAA : 0%
+- Banque AAA : 20%
+- Immobilier résidentiel : 50%
+- Immobilier commercial : 100%
+- Non noté / Autres : 100%
+
+
+## Formule
+RWA = EAD × risk_weight
+- **EAD** (Exposure At Default) : montant exposé au risque (souvent le montant résiduel du prêt)
+- **risk_weight** : pourcentage de pondération selon le type d’exposition
+
+## Exemple
+- Prêt à une entreprise de 1 000 € (risk_weight 100%) :
+  RWA = 1 000 × 1.00 = 1 000 €
+- Prêt à un particulier de 1 500 € (risk_weight 75%) :
+  RWA = 1 500 × 0.75 = 1 125 €
+- Obligation souveraine AAA de 4 000 € (risk_weight 0%) :
+  RWA = 4 000 × 0.00 = 0 €
+
+## Utilité
+ecl_web_app
+Le total des RWA permet de calculer le ratio de solvabilité de la banque
+et le capital réglementaire à détenir pour couvrir les risques de crédit.
+
+## Références
+- CRR3 (Capital Requirements Regulation)
+- Bâle III
+- Documentation bancaire

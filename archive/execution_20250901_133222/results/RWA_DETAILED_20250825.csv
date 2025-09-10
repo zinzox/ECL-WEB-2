@@ -1,0 +1,5 @@
+EAD,type_exposition,risk_weight,RWA
+1000,corporate,1.0,1000
+2000,corporate,1.0,2000
+1500,retail,0.75,1125
+4000,sovereign,0.0,0

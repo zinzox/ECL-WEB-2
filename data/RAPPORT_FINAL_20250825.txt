@@ -1,0 +1,31 @@
+RAPPORT FINAL - PIPELINE ECL
+==================================================
+
+Date de traitement : 20250825
+Date de génération : 2025-08-25 10:57:43
+
+1. DONNÉES GÉNÉRÉES PAR L'ETL
+------------------------------
+contreparties             : 1,000 lignes
+expositions               : 2,500 lignes
+garanties                 : 1,500 lignes
+notations                 : 1,000 lignes
+parametres                : 1,275 lignes
+criteres                  : 8 lignes
+macro                     : 360 lignes
+defauts                   : 137 lignes
+expositions_enrichies     : 2,500 lignes
+
+2. RÉSULTATS DU STAGING
+------------------------------
+Stage 1 : 1,959 (78.4%)
+Stage 2 : 404 (16.2%)
+Stage 3 : 137 (5.5%)
+
+3. MONTANTS PAR STAGE FINAL
+------------------------------
+Stage 1 : 2,744,079,202.90 € (79.6%)
+Stage 2 : 510,300,398.56 € (14.8%)
+Stage 3 : 192,978,167.77 € (5.6%)
+
+Montant total : 3,447,357,769.23 €
